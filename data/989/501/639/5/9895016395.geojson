@@ -9,7 +9,19 @@
     "geom:bbox":"42.82796,11.38526,42.82796,11.38526",
     "geom:latitude":11.38526,
     "geom:longitude":42.82796,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Assa Hougoud",
+    "gn:country_code":"DJ",
+    "gn:dem":790,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12041426,
+    "gn:latitude":11.38526,
+    "gn:longitude":42.82796,
+    "gn:modification_date":"2025-07-14",
+    "gn:name":"Assa Hougoud",
     "gn:population":672,
+    "gn:timezone":"Africa/Djibouti",
     "iso:country":"DJ",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759739 (Ali Sabieh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12041426: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12041426"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895016395,
-    "wof:lastmodified":1795735157,
+    "wof:lastmodified":1795932442,
     "wof:name":"Assa Hougoud",
     "wof:parent_id":1108759739,
     "wof:placetype":"locality",

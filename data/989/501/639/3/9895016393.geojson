@@ -9,6 +9,18 @@
     "geom:bbox":"42.64788,11.9584,42.64788,11.9584",
     "geom:latitude":11.9584,
     "geom:longitude":42.64788,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Adoyla",
+    "gn:country_code":"DJ",
+    "gn:dem":960,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12041424,
+    "gn:latitude":11.9584,
+    "gn:longitude":42.64788,
+    "gn:modification_date":"2019-04-17",
+    "gn:name":"Adoyla",
+    "gn:timezone":"Africa/Djibouti",
     "iso:country":"DJ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759767 (Randa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12041424: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12041424"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895016393,
-    "wof:lastmodified":1795735157,
+    "wof:lastmodified":1795932442,
     "wof:name":"Adoyla",
     "wof:parent_id":1108759767,
     "wof:placetype":"locality",

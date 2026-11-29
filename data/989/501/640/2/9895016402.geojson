@@ -9,7 +9,19 @@
     "geom:bbox":"42.65822,11.21393,42.65822,11.21393",
     "geom:latitude":11.21393,
     "geom:longitude":42.65822,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Doudoub Bolole",
+    "gn:country_code":"DJ",
+    "gn:dem":575,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12041435,
+    "gn:latitude":11.21393,
+    "gn:longitude":42.65822,
+    "gn:modification_date":"2025-07-14",
+    "gn:name":"Doudoub Bolole",
     "gn:population":153,
+    "gn:timezone":"Africa/Djibouti",
     "iso:country":"DJ",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759751 (Dikhil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12041435: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12041435"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895016402,
-    "wof:lastmodified":1795735157,
+    "wof:lastmodified":1795932442,
     "wof:name":"Doudoub Bolole",
     "wof:parent_id":1108759751,
     "wof:placetype":"locality",
