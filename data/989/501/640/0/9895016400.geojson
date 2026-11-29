@@ -9,6 +9,18 @@
     "geom:bbox":"43.30217,12.45346,43.30217,12.45346",
     "geom:latitude":12.45346,
     "geom:longitude":43.30217,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Fagal",
+    "gn:country_code":"DJ",
+    "gn:dem":6,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12041433,
+    "gn:latitude":12.45346,
+    "gn:longitude":43.30217,
+    "gn:modification_date":"2019-04-17",
+    "gn:name":"Fagal",
+    "gn:timezone":"Africa/Djibouti",
     "iso:country":"DJ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759759 (Obock), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12041433: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12041433"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895016400,
-    "wof:lastmodified":1795735157,
+    "wof:lastmodified":1795932442,
     "wof:name":"Fagal",
     "wof:parent_id":1108759759,
     "wof:placetype":"locality",

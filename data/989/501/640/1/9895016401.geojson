@@ -9,7 +9,19 @@
     "geom:bbox":"42.93739,12.12484,42.93739,12.12484",
     "geom:latitude":12.12484,
     "geom:longitude":42.93739,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Egahlou",
+    "gn:country_code":"DJ",
+    "gn:dem":461,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12041434,
+    "gn:latitude":12.12484,
+    "gn:longitude":42.93739,
+    "gn:modification_date":"2025-12-11",
+    "gn:name":"Egahlou",
     "gn:population":1512,
+    "gn:timezone":"Africa/Djibouti",
     "iso:country":"DJ",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759759 (Obock), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12041434: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12041434"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895016401,
-    "wof:lastmodified":1795735157,
+    "wof:lastmodified":1795932442,
     "wof:name":"Egahlou",
     "wof:parent_id":1108759759,
     "wof:placetype":"locality",

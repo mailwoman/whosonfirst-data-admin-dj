@@ -9,6 +9,18 @@
     "geom:bbox":"42.84784,12.45751,42.84784,12.45751",
     "geom:latitude":12.45751,
     "geom:longitude":42.84784,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Ribta",
+    "gn:country_code":"DJ",
+    "gn:dem":291,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12041444,
+    "gn:latitude":12.45751,
+    "gn:longitude":42.84784,
+    "gn:modification_date":"2019-04-17",
+    "gn:name":"Ribta",
+    "gn:timezone":"Africa/Djibouti",
     "iso:country":"DJ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759757 (Alaili Dadda), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12041444: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12041444"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895016410,
-    "wof:lastmodified":1795735157,
+    "wof:lastmodified":1795932442,
     "wof:name":"Ribta",
     "wof:parent_id":1108759757,
     "wof:placetype":"locality",

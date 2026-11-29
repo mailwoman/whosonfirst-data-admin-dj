@@ -9,7 +9,19 @@
     "geom:bbox":"42.94184,11.35271,42.94184,11.35271",
     "geom:latitude":11.35271,
     "geom:longitude":42.94184,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Anaba",
+    "gn:country_code":"DJ",
+    "gn:dem":491,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12041425,
+    "gn:latitude":11.35271,
+    "gn:longitude":42.94184,
+    "gn:modification_date":"2025-07-14",
+    "gn:name":"Anaba",
     "gn:population":363,
+    "gn:timezone":"Africa/Djibouti",
     "iso:country":"DJ",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759739 (Ali Sabieh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12041425: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12041425"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895016394,
-    "wof:lastmodified":1795735157,
+    "wof:lastmodified":1795932442,
     "wof:name":"Anaba",
     "wof:parent_id":1108759739,
     "wof:placetype":"locality",
